@@ -21,11 +21,11 @@
 * Create sac-kcop/assetExt/freeTypeFont folder
 * Download a freeTypeFont .ttf that supports unicode characters into sac-kcop/assetExt/freeTypeFont folder
 * Copy sac-kcop/src/river/exertion/sac/asset/sac_char_ext.txt extended characters file into sac-kcop/assetExt/freeTypeFont folder, named as such:
-* * If the freeTypeFont .ttf is FONT100.ttf, the extended characters file should be named FONT100_ext.txt
+   * If the freeTypeFont .ttf is FONT100.ttf, the extended characters file should be named FONT100_ext.txt
 
 ### Build sac-kcop
 * Using the sacFatJarDeploy task
-* * This task should place a sac-kcop-<version>.jar file in the sac-kcop/assetExt/plugin folder.
+   * This task should place a sac-kcop-<version>.jar file in the sac-kcop/assetExt/plugin folder.
 
 ### Run sac-kcop
 * from the sac-kcop directory, run the following command line:
