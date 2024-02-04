@@ -8,6 +8,8 @@
 * Clone [sac-kcop repo](https://github.com/exertionriver/sac-kcop) into sac-kcop folder
 * Create sac-kcop/lib folder
 * Download [Thomas Mack's Java Swiss Ephemeris](http://www.th-mack.de/international/download/index.html) port into sac-kcop/lib folder
+  * [Note](https://groups.io/g/swisseph/message/10807?p=%2C%2C%2C20%2C0%2C0%2C0%3A%3ACreated%2C%2Cjni%2C20%2C2%2C0%2C91171832) on Thomas Mack's maintenance of Java port
+  * [Note](https://groups.io/g/swisseph/topic/104119061#12106) Swiss Ephemeris port may change for v0.6 to using [Yuriy Krimlov's JNI port](https://github.com/krymlov/swe-jni-lib)  
 * Create sac-kcop/assetExt/plugin/ephe folder
 * Download [Swiss Ephermeris data files](https://github.com/aloistr/swisseph/tree/master/ephe) into sac-kcop/assetExt/plugin/ephe folder
 
