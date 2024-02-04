@@ -4,7 +4,7 @@
 
 ### Install Code / Libraries
 * Create sac-kcop folder on local machine
-* Download kcop v0.12 jar file (forthcoming) into sac-kcop folder
+* Download [kcop v0.12 jar file](https://github.com/exertionriver/kcop/blob/main/lib/kcop-v0.12.jar) into sac-kcop folder
 * Clone [sac-kcop repo](https://github.com/exertionriver/sac-kcop) into sac-kcop folder
 * Create sac-kcop/lib folder
 * Download [Thomas Mack's Java Swiss Ephemeris](http://www.th-mack.de/international/download/index.html) port into sac-kcop/lib folder
